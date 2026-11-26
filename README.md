@@ -10,7 +10,7 @@ I manage IT systems, troubleshooting, IT costs and vendors, and I'm building han
 | [Linux Health Check & Log Cleanup](https://github.com/siw2539-svg/linux-health-check) | Bash + Python automation, pytest, CI with shellcheck and ruff |
 | [Containerized Web App & Security Scan](https://github.com/siw2539-svg/container-security-scan) | Docker multi-stage build, Kubernetes manifests, Trivy image and config scanning in CI |
 | [AWS Cloud & FinOps Governance Lab](https://github.com/siw2539-svg/aws-finops-lab) | VPC/EC2 via AWS CLI, least-privilege IAM, cost tags, AWS Budgets alerts |
-| [DevOps Fundamentals Labs](https://github.com/siw2539-svg/devops-fundamentals-labs) | Linux users/permissions/systemd, Git workflow + secret-blocking hook, Docker Compose, network troubleshooting, Grafana + Prometheus monitoring |
+| [DevOps Fundamentals Labs](https://github.com/siw2539-svg/devops-fundamentals-labs) | Linux users/permissions/systemd, Git workflow + secret-blocking hook, Docker Compose, network troubleshooting |
 
 ## 📚 Training
 
